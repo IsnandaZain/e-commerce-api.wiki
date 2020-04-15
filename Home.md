@@ -3,9 +3,9 @@ Online Shop Website API :
 Admin Feature : 
 
 ### Product
-* get product
-* list product
+* [get-product](get product) *`get`*
+* [list-product](list product) *`get`*
 
 ### User
-* register
-* login
+* [user-register](user register) *`post`*
+* [user-login](user login) *`post`*
