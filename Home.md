@@ -1,6 +1,6 @@
 Online Shop Website API :
 
-Admin Feature : 
+Admin feature : [disini](admin-feature-page)
 
 ### Product
 * [get product](get-product) *`get`*
